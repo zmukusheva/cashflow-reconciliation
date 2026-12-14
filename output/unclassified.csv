@@ -1,0 +1,3 @@
+date,bank,account,bank_doc_no,counterparty,purpose,currency,debit_in,credit_out,rate,amount_kzt,dds_article,rule_id,direction,month,signed_kzt
+2026-02-19,Alpha Bank,ALPHA-KZT,AL-310130,Green Leaf Services LLP,оплата по счёту № 17 от 12.02.2026,KZT,0.0,685000.0,1.0,685000.0,НЕ РАЗНЕСЕНО,,OUT,2026-02,-685000.0
+2026-05-21,Beta Bank,BETA-KZT,BE-310371,Delta Consult LLP,оплата согласно договору,KZT,0.0,1450000.0,1.0,1450000.0,НЕ РАЗНЕСЕНО,,OUT,2026-05,-1450000.0

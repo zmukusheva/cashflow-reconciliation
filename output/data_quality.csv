@@ -1,0 +1,3 @@
+issue,voucher,payment_date,account,counterparty,amount_kzt,budget_code
+Пустая статья бюджета,VCH-500082,2026-02-02,ALPHA-KZT,Swift Cargo LLP,660504.3,
+Статья не найдена в справочнике,VCH-500130,2026-02-19,ALPHA-KZT,Green Leaf Services LLP,685000.0,B-999
